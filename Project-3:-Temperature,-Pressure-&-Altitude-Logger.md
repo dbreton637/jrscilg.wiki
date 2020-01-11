@@ -25,10 +25,8 @@ Atmospheric pressure dropped by about 3 hPa during the course of the work, so th
 
 # Results
 
-![LymeHill Altitude vs. Elapsed Time](https://photos.app.goo.gl/4XXQ8caDt79k2fRR8)
-
+![image](https://user-images.githubusercontent.com/58796859/72210099-29cf4b80-3484-11ea-886c-fb405f84b10f.png)
 Plot of altitude vs. time for River to Summit and Summit to River trips.  he latter is much shorter because (a) it is downhill and (b) my assistant was springing, gazelle-like down the side of the mountain, and the CPX and battery case both fell off, interrupting the measurements.  We eventually got it restarted about 5 minutes later, but we had descended a bit by then.
 
-![LymeHill Temperature vs. Elapsed Time](https://photos.app.goo.gl/QQLXqvbqkXZTUoiY6)
-
+![image](https://user-images.githubusercontent.com/58796859/72210106-4cf9fb00-3484-11ea-83e7-24890947bb57.png)
 Plot of temperature vs. time for River to Summit and Summit to River trips.

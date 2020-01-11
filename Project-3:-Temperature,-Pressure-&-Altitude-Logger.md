@@ -23,9 +23,9 @@ To test the operation of the sensor, we decided to take it on a hike from the Co
 
 In hindsight, we should have included more stationary measurements to get a better sense of how much variability the sensor and the environment contribute to a given measurement.  We did stationary measurements for 10 min at the summit, and 5 minutes upon returning to the river, but an initial stationary measurement at the river would have tied things together much better, since we started and ended at the same place/elevation.  A map of the area with our (very approximate) route in red.
 
-MAP!
+![image](https://user-images.githubusercontent.com/58796859/72210500-8a618700-348a-11ea-86a5-9b53db977c95.png)
 
-Atmospheric pressure dropped by about 3 hPa during the course of the work, so the summit elevations may be a little exaggerated, but overall these numbers seem reasonable.
+Atmospheric pressure dropped by about 3 hPa during the course of the work, so the summit elevations are a little exaggerated, but overall these numbers seem reasonable.  The actual height of Lyme Hill is 320 m, and our sensor reported a value of 330 m, so about 3% error.  Not too bad for ten bucks.
 
 # Results
 The results are actually pretty good, with the added bonus of capturing a sort of rare meteorological phenomenon called a [temperature inversion](https://en.wikipedia.org/wiki/Inversion_(meteorology)).  More on this in a bit.
@@ -43,3 +43,12 @@ Plot of temperature vs. time for River to Summit and Summit to River trips.  Sam
 ![image](https://user-images.githubusercontent.com/58796859/72210300-32755100-3487-11ea-89cb-97a9a8356038.png)
 
 Plot of temperature vs. elevation.  Note that temperature **increases** as we climb.  This is contrary to the normal state of affairs, and is proof of a temperature inversion in the Connecticut River valley on the day of the measurements.
+
+# Discussion
+So here is where the science would come in:
+* discussing the barometric law (pressure being directly proportional to the density, acceleration due to gravity, and the depth of the ocean/atmosphere)
+* how this law allows us to deduce altitude from measured pressure
+* the normal adiabatic lapse rate (the notion that air temperature goes down as we climb higher in the atmosphere)
+* what a temperature inversion is, and what it looks like in data form
+* potentially negative impacts of temperature inversions (trapping of pollution in valleys), and how systems like ours might detect them as they are forming
+* etc.

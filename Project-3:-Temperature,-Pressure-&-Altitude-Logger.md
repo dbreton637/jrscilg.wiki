@@ -24,8 +24,11 @@ In hindsight, we should have included more stationary measurements to get a bett
 Atmospheric pressure dropped by about 3 hPa during the course of the work, so the summit elevations may be a little exaggerated, but overall these numbers seem reasonable.
 
 # Results
+
 ![LymeHill Altitude vs. Elapsed Time](https://photos.app.goo.gl/4XXQ8caDt79k2fRR8)
+
 Plot of altitude vs. time for River to Summit and Summit to River trips.  he latter is much shorter because (a) it is downhill and (b) my assistant was springing, gazelle-like down the side of the mountain, and the CPX and battery case both fell off, interrupting the measurements.  We eventually got it restarted about 5 minutes later, but we had descended a bit by then.
 
 ![LymeHill Temperature vs. Elapsed Time](https://photos.app.goo.gl/QQLXqvbqkXZTUoiY6)
+
 Plot of temperature vs. time for River to Summit and Summit to River trips.

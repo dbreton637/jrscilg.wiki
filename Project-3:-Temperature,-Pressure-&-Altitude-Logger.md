@@ -24,9 +24,14 @@ In hindsight, we should have included more stationary measurements to get a bett
 Atmospheric pressure dropped by about 3 hPa during the course of the work, so the summit elevations may be a little exaggerated, but overall these numbers seem reasonable.
 
 # Results
+The results are actually pretty good, with the added bonus of capturing a sort of rare meteorological phenomenon called a [temperature inversion](https://en.wikipedia.org/wiki/Inversion_(meteorology)).  More on this in a bit.
+
+The most straightforward way we can visualize our data is to plot is versus elapsed time, as we do in the two following plots of altitude and temperature versus time.
 
 ![image](https://user-images.githubusercontent.com/58796859/72210099-29cf4b80-3484-11ea-886c-fb405f84b10f.png)
-Plot of altitude vs. time for River to Summit and Summit to River trips.  he latter is much shorter because (a) it is downhill and (b) my assistant was springing, gazelle-like down the side of the mountain, and the CPX and battery case both fell off, interrupting the measurements.  We eventually got it restarted about 5 minutes later, but we had descended a bit by then.
+
+Plot of altitude vs. time for River to Summit and Summit to River trips.  The latter is much shorter because (a) it is downhill and (b) my assistant was springing, gazelle-like down the side of the mountain, and the CPX and battery case both fell off, interrupting the measurements.  We eventually got it restarted about 5 minutes later, but we had descended a bit by then.
 
 ![image](https://user-images.githubusercontent.com/58796859/72210106-4cf9fb00-3484-11ea-83e7-24890947bb57.png)
-Plot of temperature vs. time for River to Summit and Summit to River trips.
+
+Plot of temperature vs. time for River to Summit and Summit to River trips.  Same loss of first 5 min of data on the downward trip.

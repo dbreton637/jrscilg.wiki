@@ -11,3 +11,4 @@ Welcome to the Junior Scientist League (jrscilg) wiki!
 # Projects
 * Project 1: Ohm's Law, Analog-to-digital conversion, and Dimmer Circuit
 * Project 2: Logging Temperature
+* [Project 3](https://github.com/dbreton637/jrscilg/wiki/Project-3:-Temperature,-Pressure-&-Altitude-Logger): Temperature, Pressure and Altitude with the BMP280

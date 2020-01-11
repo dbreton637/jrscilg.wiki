@@ -17,9 +17,13 @@ The code for this project (tpalogger.py) is fairly similar to the on-board tempe
 When we were outside, we could not see red LED which indicated that the system was working... and so we concluded (wrongly) that something was wrong.  We returned home and added an audible "beep" to the code, indicating when measurement & storage were happening.  This was much more satisfactory.
 
 # Methods
-To test the operation of the sensor, we decided to take it on a hike from the Connecticut River to the summit of Lyme Hill, and record data both ways, making a measurement every minute.  We attached the sensor to one end of a yardstick, attached the CPX and battery case near the other end, leaving some space for a handle.  We made the trip on 11 Jan 2020 (very warm!) kept notes on timing in a small notebook.
+To test the operation of the sensor, we decided to take it on a hike from the Connecticut River to the summit of Lyme Hill, and record data both ways, making a measurement every minute.  We attached the sensor to one end of a yardstick, attached the CPX and battery case near the other end, leaving some space for a handle.  We made the trip on 11 Jan 2020 (very warm!) kept notes on timing in a small notebook.  A photo of the setup follows.
 
-In hindsight, we should have included more stationary measurements to get a better sense of how much variability the sensor and the environment contribute to a given measurement.  We did stationary measurements for 10 min at the summit, and 5 minutes upon returning to the river, but an initial stationary measurement at the river would have tied things together much better, since we started and ended at the same place/elevation.
+![image](https://user-images.githubusercontent.com/58796859/72210433-808b5400-3489-11ea-8305-b02d01140f1f.png)
+
+In hindsight, we should have included more stationary measurements to get a better sense of how much variability the sensor and the environment contribute to a given measurement.  We did stationary measurements for 10 min at the summit, and 5 minutes upon returning to the river, but an initial stationary measurement at the river would have tied things together much better, since we started and ended at the same place/elevation.  A map of the area with our (very approximate) route in red.
+
+MAP!
 
 Atmospheric pressure dropped by about 3 hPa during the course of the work, so the summit elevations may be a little exaggerated, but overall these numbers seem reasonable.
 
@@ -35,3 +39,7 @@ Plot of altitude vs. time for River to Summit and Summit to River trips.  The la
 ![image](https://user-images.githubusercontent.com/58796859/72210106-4cf9fb00-3484-11ea-83e7-24890947bb57.png)
 
 Plot of temperature vs. time for River to Summit and Summit to River trips.  Same loss of first 5 min of data on the downward trip.
+
+![image](https://user-images.githubusercontent.com/58796859/72210300-32755100-3487-11ea-89cb-97a9a8356038.png)
+
+Plot of temperature vs. elevation.  Note that temperature **increases** as we climb.  This is contrary to the normal state of affairs, and is proof of a temperature inversion in the Connecticut River valley on the day of the measurements.

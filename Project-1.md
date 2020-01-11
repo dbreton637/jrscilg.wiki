@@ -1,6 +1,7 @@
-Does basic LaTeX work?
+This is Ohm's Law:
+
 ![f1]
 
-I hope so!
+where V is the voltage, I is the current and R is the resistance.
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=V=IR

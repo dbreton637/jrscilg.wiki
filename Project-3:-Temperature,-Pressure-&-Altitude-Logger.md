@@ -11,57 +11,21 @@ We are using the BMP280 pressure and temperature sensor, purchased from Adafruit
 We fabricated a wiring harness to connect the sensor to a 1 m long section of wire so that the sensor could be held away from our body heat, and thus give a more accurate reading.
 
 # Software
-The code for this project is fairly similar to the on-board temperature logger developed earlier:
-
-`
-# tpalogger.py -- temperature, pressure, altitude logger
-# using BPM280 sensor and CPX
-# Daniel J. Breton, 11 Jan 2020
-
-import time
-import board
-import busio
-import adafruit_bmp280
-from adafruit_circuitplayground.express import cpx
-
-# Create library object using our Bus I2C port
-i2c = busio.I2C(board.SCL, board.SDA)
-bmp280 = adafruit_bmp280.Adafruit_BMP280_I2C(i2c)
-
-# change this to match the location's pressure (hPa) at sea level
-# find this number locally at
-# https://forecast.weather.gov/MapClick.php?lat=43.81040000000007&lon=-72.15544999999997#.XhnlGuF7k5k
-bmp280.sea_level_pressure = 1018.9  # mb = hPa
-
-sup = time.time()  # startup time, seconds since epoch
-
-# endless loop
-while True:
-    cpx.red_led = True  # turn on red led while collecting data
-    cpx.play_tone(1000,0.10)  # beep!  1000 Hz tone, for 0.1 sec duration
-
-    # open up a file for data storage
-    fh = open("data.txt","a")  # "a" is for append
-    
-    #get current time
-    now = time.time()
-
-    # build output string
-    str = "%d,%0.1f,%0.1f,%0.2f\n" % (now-sup, bmp280.temperature,bmp280.pressure,bmp280.altitude)
-    
-    # turn off red led to let user know it is safe to turn off power
-    cpx.red_led = False
-
-    # write output string to file
-    fh.write(str)
-    # close file to avoid file corruption
-    fh.close()
-        
-    # pause in-between measurements
-    time.sleep(60)  # 60 sec = 1 min
-`
+The code for this project (tpalogger.py) is fairly similar to the on-board temperature logger developed earlier.
 
 # Initial field testing
 When we were outside, we could not see red LED which indicated that the system was working... and so we concluded (wrongly) that something was wrong.  We returned home and added an audible "beep" to the code, indicating when measurement & storage were happening.  This was much more satisfactory.
 
+# Methods
+To test the operation of the sensor, we decided to take it on a hike from the Connecticut River to the summit of Lyme Hill, and record data both ways, making a measurement every minute.  We attached the sensor to one end of a yardstick, attached the CPX and battery case near the other end, leaving some space for a handle.  We made the trip on 11 Jan 2020 (very warm!) kept notes on timing in a small notebook.
+
+In hindsight, we should have included more stationary measurements to get a better sense of how much variability the sensor and the environment contribute to a given measurement.  We did stationary measurements for 10 min at the summit, and 5 minutes upon returning to the river, but an initial stationary measurement at the river would have tied things together much better, since we started and ended at the same place/elevation.
+
+Atmospheric pressure dropped by about 3 hPa during the course of the work, so the summit elevations may be a little exaggerated, but overall these numbers seem reasonable.
+
 # Results
+![LymeHill Altitude vs. Elapsed Time](https://photos.app.goo.gl/4XXQ8caDt79k2fRR8)
+Plot of altitude vs. time for River to Summit and Summit to River trips.  he latter is much shorter because (a) it is downhill and (b) my assistant was springing, gazelle-like down the side of the mountain, and the CPX and battery case both fell off, interrupting the measurements.  We eventually got it restarted about 5 minutes later, but we had descended a bit by then.
+
+![LymeHill Temperature vs. Elapsed Time](https://photos.app.goo.gl/QQLXqvbqkXZTUoiY6)
+Plot of temperature vs. time for River to Summit and Summit to River trips.

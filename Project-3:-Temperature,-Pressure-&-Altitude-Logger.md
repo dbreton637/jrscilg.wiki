@@ -11,7 +11,7 @@ We are using the BMP280 pressure and temperature sensor, purchased from Adafruit
 We fabricated a wiring harness to connect the sensor to a 1 m long section of wire so that the sensor could be held away from our body heat, and thus give a more accurate reading.
 
 # Software
-The code for this project (tpalogger.py) is fairly similar to the on-board temperature logger developed earlier.
+The code for this project is 'tpalogger.py' and is fairly similar to the on-board temperature logger developed earlier.  The only significant difference is that we are now recording four different types of data (time, temperature, pressure, altitude) instead of just two (time, temperature).
 
 # Initial field testing
 When we were outside, we could not see red LED which indicated that the system was working... and so we concluded (wrongly) that something was wrong.  We returned home and added an audible "beep" to the code, indicating when measurement & storage were happening.  This was much more satisfactory.
@@ -44,11 +44,26 @@ Plot of temperature vs. time for River to Summit and Summit to River trips.  Sam
 
 Plot of temperature vs. elevation.  Note that temperature **increases** as we climb.  This is contrary to the normal state of affairs, and is proof of a temperature inversion in the Connecticut River valley on the day of the measurements.
 
+# Visualization
+The plots above were made in `gnuplot`, an interactive graphing program.  
+
+But we can make plots in Python too, and I've sketched out what that might look like in 'tpa-plot.py'.  If you point that program at `uphill-data.csv`, the plot below results.
+
+![image](https://user-images.githubusercontent.com/58796859/72230193-e0652600-3581-11ea-85dc-e9b318d6dfba.png)
+
+Here is a plot of temperature versus altitude for the trip up, again, using Python.
+
+![image](https://user-images.githubusercontent.com/58796859/72230605-99c4fb00-3584-11ea-9404-a598ca2359b5.png)
+
 # Discussion
 So here is where the science would come in:
 * discussing the barometric law (pressure being directly proportional to the density, acceleration due to gravity, and the depth of the ocean/atmosphere)
 * how this law allows us to deduce altitude from measured pressure
 * the normal adiabatic lapse rate (the notion that air temperature goes down as we climb higher in the atmosphere)
 * what a temperature inversion is, and what it looks like in data form
-* potentially negative impacts of temperature inversions (trapping of pollution in valleys), and how systems like ours might detect them as they are forming
-* etc.
+* potentially negative impacts of temperature inversions (trapping of pollution in valleys), and how systems like ours might detect them as they are forming.
+
+# Further work 
+* if we repeated this measurement under different (i.e. non-inversion) conditions, what do we think the data might look like?  how closely does it match the rate predicted by the adiabatic lapse rate?
+* if we set up two loggers, one at the river and one at the summit and recorded over a few days, what differences might we expect?
+* if we set up two loggers, one in Thetford and one in Lyme and recorded over a few days, what differences might we expect?

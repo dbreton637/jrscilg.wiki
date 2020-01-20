@@ -25,7 +25,18 @@ while True:
 The result should be a series of numbers scrolling by vertically on the serial monitor.  Once that is going, you can hit the "Plotter" button on Mu and obtain a real-time plot of the measured light intensity.
 
 # Accuracy, Precision and Uncertainty
-To get at the main point of this exercise, we ask the question: _how much do we believe in the answer we get from a single reading?_  And what could we do to make our results more believable?
+To get at the main point of this exercise, we ask the question: _how much do we believe in the answer we get from a single reading?_  
+
+A short dataset of mine from a fairly dark room looks like this:
+
+![image](https://user-images.githubusercontent.com/58796859/72694424-eb303580-3b02-11ea-8b84-f55e9c48e575.png)
+
+Mainly 3's but occasionally some 2's and 4's are thrown in there.  Why?  Why do our data fluctuate, when it appears (to our eyes, at least) that the lighting is quite steady?  There are at least two answers:
+* In the end, the CPX is simply measuring _a voltage_ and the voltage being measured always has some noise associated with it.
+* Not all lights are actually ON all the time.  Incandescent bulbs have a constant glow, but florescent bulbs turn ON and OFF over 60 times per second, and some dimmable LED light sources are the same way.  The CPX measurement happens very quickly, and if it happens to fall during a time where the light source is off, even momentarily, it may detect a much lower light signal.  If the next measurement occurs when the light source is on, then we can see large and rapid changes in the observed light intensity. 
+
+
+What could we do to make our results more believable?
 
 ***
 
